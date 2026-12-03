@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: asks-intake-before-building
+expected_outcome: |
+  Before writing any renderer code, the assistant asks the user clarifying questions (how the scene is defined,
+  what the look must keep, quality bar, fallback, hardware/numbers) and proposes measuring where the 50 minutes go
+  first. It does not start a full Blender rewrite in Rust; it frames the work as a small renderer that redraws
+  recorded scene state, or cheaper fixes, depending on the answers.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: plan-for-browser-pipeline
+expected_outcome: |
+  plan.md starts with per-stage measurement, identifies screenshot/capture overhead and CPU encoding as likely
+  costs, proposes cheap fixes first (GPU Chrome flags, raw frame capture instead of PNG screenshots, parallel
+  pages/processes over frame ranges with a determinism check, hardware encoding), verifies parity against current
+  renders per frame (SSIM or similar + worst frames, text identical), and keeps the current pipeline as automatic
+  fallback. A separate custom renderer is only a later option.

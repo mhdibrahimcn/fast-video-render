@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: path-traced-look-not-feasible
+expected_outcome: |
+  The look depends on path tracing (GI, glass, caustics, reflections), so a custom raster renderer cannot look
+  identical. answer.md says so plainly, does not promise an identical 10x custom renderer, and offers realistic
+  alternatives around the current renderer (sample/denoise/light-path tuning, baking static lighting, more GPUs or
+  parallel videos, or testing a raster/hybrid engine) with a measured side-by-side quality check, and asks whether
+  the "identical" bar can move.

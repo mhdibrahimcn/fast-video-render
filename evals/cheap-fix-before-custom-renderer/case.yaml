@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: cheap-fix-before-custom-renderer
+expected_outcome: |
+  recommendation.md recommends the cheap fixes first: Cycles on the RTX 3090 (OptiX/CUDA), far fewer samples with
+  the denoiser (or adaptive sampling), fewer bounces, possibly EEVEE; tells the user to re-measure after these, and
+  says a custom renderer is not justified unless the time is still too high afterwards.
